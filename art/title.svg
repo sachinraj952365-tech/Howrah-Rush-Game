@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-32 0 796 404">
+ <defs>
+  <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".53" stop-color="#fffdf1"/><stop offset=".54" stop-color="#e6f6ff"/><stop offset="1" stop-color="#b2def8"/></linearGradient>
+  <linearGradient id="sun" x2=".06" y2="1"><stop stop-color="#fff986"/><stop offset=".14" stop-color="#ffe33f"/><stop offset=".50" stop-color="#ffbf09"/><stop offset=".51" stop-color="#ffac08"/><stop offset="1" stop-color="#ff6600"/></linearGradient>
+  <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#2777bc"/><stop offset="1" stop-color="#0b3c81"/></linearGradient>
+  <path id="h" d="M0 0 H33 V45 H58 V0 H91 V124 H58 V78 H33 V124 H0Z"/>
+  <path id="r" d="M0 0 H65 Q92 0 92 25 V55 Q92 73 72 77 L95 124 H58 L39 81 H33 V124 H0Z M33 28 V54 H53 Q59 54 59 48 V34 Q59 28 53 28Z" fill-rule="evenodd"/>
+  <g id="howrah" fill-rule="evenodd">
+    <use xlink:href="#h"/><path d="M127 0H163 Q192 0 192 30 V94 Q192 124 163 124 H127 Q98 124 98 94 V30 Q98 0 127 0ZM139 29 Q131 29 131 37 V87 Q131 95 139 95 H151 Q159 95 159 87 V37 Q159 29 151 29Z"/>
+    <path d="M194 0 H228 L234 69 L247 0 H277 L288 69 L297 0 H330 L308 124 H273 L261 62 L248 124 H212Z"/>
+    <use xlink:href="#r" x="334"/>
+    <path d="M427 124 L455 0 H501 L527 124 H492 L489 103 H465 L461 124Z M468 77 H486 L477 28Z"/>
+    <use xlink:href="#h" x="533"/>
+  </g>
+  <g id="rush" fill-rule="evenodd" transform="translate(111 126) scale(1.16 1.29)">
+    <use xlink:href="#r"/>
+    <path d="M99 0 H132 V87 Q132 94 139 94 H150 Q157 94 157 87 V0 H190 V94 Q190 124 161 124H128 Q99 124 99 94Z"/>
+    <path d="M288 41 H255 V33 Q255 27 249 27 H237 Q230 27 230 33 V37 Q230 42 237 44 L269 54 Q288 60 288 77 V99 Q288 124 262 124 H223 Q197 124 197 100 V84 H230 V91 Q230 97 237 97 H249 Q255 97 255 91 V86 Q255 82 249 80 L216 70 Q197 64 197 46 V26 Q197 0 224 0 H262 Q288 0 288 25Z"/>
+    <use xlink:href="#h" x="295"/>
+  </g>
+  <path id="go" d="M-11 137 H126 L116 247 L24 250 L111 219 L-36 211 L89 183 L-66 166Z M537 137 H668 L589 173 L650 178 L574 207 L622 220 L531 242Z"/>
+  <path id="star" d="M0-29 Q1-3 22 0 Q1 2 0 29 Q-2 2-23 0 Q-2-2 0-29" fill="white"/>
+ </defs>
+ <g transform="translate(77 87) skewY(-6) skewX(-10)" stroke-linejoin="round">
+  <use xlink:href="#go" stroke="#101e40" fill="#fa500a" stroke-width="12"/>
+  <use xlink:href="#go" fill="#ff7808"/>
+  <path fill="#ffda12" d="M0 144 L123 169 L-49 165 L107 152ZM45 191L132 192L-19 210ZM555 149 L650 141 L551 172ZM552 181L636 180L552 199Z"/>
+  <g stroke="#0a1835" fill="#0a1835" stroke-width="22">
+    <use xlink:href="#howrah" x="-5" y="15"/><use xlink:href="#howrah"/>
+    <use xlink:href="#rush" x="-7" y="21"/><use xlink:href="#rush"/>
+  </g>
+  <g fill="url(#blue)"><use xlink:href="#howrah" x="-4" y="15"/><use xlink:href="#howrah" x="-2" y="8"/></g>
+  <use xlink:href="#howrah" fill="#78b1da" y="6"/><use xlink:href="#howrah" fill="url(#ice)"/>
+  <path stroke="#fff" fill="none" opacity=".8" stroke-width="2" d="M2 120H30 M60 120H89 M112 116 Q116 121 134 121 H161 Q173 121 182 114 M214 120H245 M275 120H306 M337 120H364 M394 120H424 M432 120H459 M495 120H523 M535 120H563 M593 120H622"/>
+  <use xlink:href="#rush" fill="#0a1835" y="8" stroke="#0a1835" stroke-width="16"/>
+  <use xlink:href="#rush" fill="#ad240b" x="-6" y="21"/><use xlink:href="#rush" fill="#de3006" x="-4" y="14"/>
+  <use xlink:href="#rush" fill="#ff5100" x="-2" y="8"/>
+  <use xlink:href="#rush" fill="url(#sun)" stroke="#ffe466" stroke-width="1.6"/>
+  <path fill="#fffaac" d="M113 128H193L119 135L115 177ZM228 128H264L234 135L230 201ZM295 128H329L302 135L298 190ZM347 173V157Q348 128 379 128H414L378 134Q351 134 347 173ZM455 128H490L460 136L456 208ZM522 128H558L529 136L523 188Z"/>
+ </g>
+ <use xlink:href="#star" x="164" y="80"/><use xlink:href="#star" transform="translate(598 147) scale(.8)"/><use xlink:href="#star" transform="translate(178 341) scale(.7)"/>
+</svg>

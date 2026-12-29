@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#122e57">
+<title>Howrah Rush</title>
+<link rel="icon" href="art/icon.svg">
+<link rel="preload" href="art/display.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="home">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+ <defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="0.45" y2="1"><stop stop-color="#ffffba"/><stop offset=".42" stop-color="#ffe33a"/><stop offset="1" stop-color="#ff9600"/></linearGradient>
+  <symbol id="trophy" viewBox="0 0 36 36">
+   <path fill="none" stroke="#ffba0c" stroke-width="3.6" d="M10 7H3q0 11 10 11m13-11h7q0 11-10 11"/>
+   <path fill="#f6850b" d="M16 19h4l1 8 5 2 1 4H9l1-4 5-2z"/>
+   <path fill="url(#metal)" d="M8 4h20c0 11-3 18-10 18S8 15 8 4M11 28h14v3H11z"/>
+   <rect x="7" y="3" width="22" height="3" rx="1" fill="#fff193"/>
+   <path fill="#f28a00" d="m18 7 1.6 3.4 3.8.5-2.8 2.6.7 3.8-3.3-1.8-3.3 1.8.7-3.8-2.8-2.6 3.8-.5z"/>
+  </symbol>
+  <symbol id="gold" viewBox="0 0 36 36">
+    <circle cx="18" cy="19" r="16" fill="#db6200"/><circle cx="18" cy="17" r="15.5" fill="url(#metal)" stroke="#fff48c" stroke-width="1.25"/>
+    <circle cx="18" cy="17" r="11.5" fill="#ffaf09" stroke="#ed7900" stroke-width="1.5"/>
+    <path fill="#ffed57" d="m18 7 3.1 6.5 7 1.1-5.1 4.9 1.2 7-6.2-3.4-6.3 3.4 1.2-7-5-4.9 7-1.1z"/>
+    <path d="M9 3q0 5-5 5 5 0 5 6 0-6 6-6-6 0-6-5" fill="white"/>
+  </symbol>
+  <symbol id="volume" viewBox="0 0 32 32"><path d="M4 11h5l8-7v24l-8-7H4z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><path d="M21 11q5 5 0 10m4-15q10 10 0 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+  <symbol id="muted" viewBox="0 0 32 32"><path d="M4 11h5l8-7v24l-8-7H4z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><path d="m22 12 8 8m0-8-8 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="expand" viewBox="0 0 32 32"><path d="M5 12V5h7m8 0h7v7m0 8v7h-7m-8 0H5v-7" fill="none" stroke="currentColor" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="shrink" viewBox="0 0 32 32"><path d="M5 12h7V5m8 0v7h7m0 8h-7v7m-8 0v-7H5" fill="none" stroke="currentColor" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="pad" viewBox="0 0 36 28"><path fill="currentColor" fill-rule="evenodd" d="M12 4c4 1 8 1 12 0 6-1 8 2 10 12s-3 12-10 5H12C5 28 0 26 2 16S6 3 12 4M9 9v3H6v3h3v3h3v-3h3v-3h-3V9zm16 2a2 2 0 1 0 4 0 2 2 0 1 0-4 0m-5 5a2 2 0 1 0 4 0 2 2 0 1 0-4 0"/></symbol>
+  <symbol id="triangle" viewBox="0 0 32 32"><path fill="currentColor" d="M5 4Q5 0 9 2l20 11q5 3 0 6L9 30q-4 2-4-2Z"/></symbol>
+  <symbol id="break" viewBox="0 0 32 32"><path stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M10 7v18M22 7v18"/></symbol>
+  <symbol id="cross" viewBox="0 0 32 32"><path stroke="currentColor" stroke-width="4" stroke-linecap="round" d="m7 7 18 18M7 25 25 7"/></symbol>
+  <symbol id="back" viewBox="0 0 32 32"><path stroke="currentColor" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="m4 13 2-9m-2 9 8-1M5 12a11.6 11.6 0 1 1 0 9"/></symbol>
+  <symbol id="house" viewBox="0 0 32 32"><path fill="currentColor" d="m1 15 15-13 15 13-3 3-2-1v12h-7v-9h-6v9H6V17l-2 1z"/></symbol>
+  <symbol id="shield" viewBox="0 0 32 32"><path fill="#5cecff" stroke="#defbff" stroke-width="2" d="M16 2 4 7q0 18 12 23Q28 25 28 7z"/><path fill="#1083d0" d="M16 6v20q8-4 8-16z"/></symbol>
+ </defs>
+</svg>
+<main id="game" aria-label="Howrah Rush">
+ <canvas id="track" aria-label="Three railway tracks at Howrah Station"></canvas>
+ <section id="home" aria-label="Title screen">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="art/portrait.png"><img id="splash" src="art/cover.png" fetchpriority="high" alt="The runner races past a Howrah local train with Howrah Bridge behind him."></picture>
+  <div class="shimmer" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="menu">
+   <h1><img src="art/title.svg" alt="Howrah Rush"></h1>
+   <button class="primary" id="play"><svg><use href="#triangle"/></svg>Play</button>
+   <button class="sub" id="guide"><svg><use href="#pad"/></svg>How to play</button>
+  </div>
+ </section>
+ <header>
+  <div class="stats">
+    <div class="chip record"><svg><use href="#trophy"/></svg><span>Best</span> <b id="best">0 m</b></div>
+    <div class="chip distance"><div id="avatar"></div><b id="meters">0 m</b></div>
+    <div class="chip"><svg><use href="#gold"/></svg><b id="coins">0</b></div>
+  </div>
+  <div class="actions">
+    <button class="round" id="audio" title="Mute sound" aria-label="Mute sound"><svg><use href="#volume"/></svg></button>
+    <button class="round" id="full" title="Full screen" aria-label="Full screen"><svg><use href="#expand"/></svg></button>
+    <button class="round" id="pause" title="Pause" aria-label="Pause"><svg><use href="#break"/></svg></button>
+  </div>
+ </header>
+ <div id="power" aria-label="Shield charge"><svg><use href="#shield"/></svg><div><div></div></div></div>
+ <div id="note" role="status" aria-live="polite"></div>
+ <dialog id="panel" aria-labelledby="headline">
+   <button id="close" class="round" aria-label="Close"><svg><use href="#cross"/></svg></button>
+   <h2 id="headline">How to play</h2>
+   <div id="instructions">
+    <p>Dodge trains and collect coins on the way out of Howrah Station.</p>
+    <div class="row"><div><kbd>←</kbd><kbd>→</kbd></div><b>Change lanes</b><span>Swipe left or right</span></div>
+    <div class="row"><div><kbd>↑</kbd></div><b>Jump</b><span>Swipe up or tap</span></div>
+    <div class="row"><div><kbd>↓</kbd></div><b>Slide</b><span>Swipe down</span></div>
+    <p class="advice"><svg><use href="#shield"/></svg>Collect 20 coins to earn a shield that blocks one hit.</p>
+   </div>
+   <div id="results">
+    <div><strong id="resultDistance"></strong>Distance</div>
+    <div><strong id="resultCoins"></strong>Coins</div>
+   </div>
+   <p id="summary"></p>
+   <button class="primary" id="continue"><svg><use href="#triangle"/></svg><span>Play</span></button>
+   <button class="sub" id="homeButton"><svg><use href="#house"/></svg>Home</button>
+ </dialog>
+ <img hidden src="art/sky.png" id="sky" alt="">
+</main>
+<script src="scene.js"></script>
+<script src="runner.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
